@@ -1,0 +1,52 @@
+{
+  "weights": {
+    "role_fit": 30,
+    "scientific_intent": 40,
+    "company_intent": 20,
+    "location": 10
+  },
+
+  "hub_locations": [
+    "Cambridge, MA",
+    "Boston, MA",
+    "South San Francisco, CA",
+    "Basel, Switzerland",
+    "Cambridge, UK",
+    "Oxford, UK"
+  ],
+
+  "senior_titles": [
+    "Director",
+    "Head",
+    "VP",
+    "Vice President",
+    "Principal",
+    "PI"
+  ],
+
+  "science_keywords": [
+    "liver",
+    "toxicity",
+    "dili",
+    "hepatic",
+    "3d",
+    "3d model",
+    "3d culture",
+    "organ-on-chip",
+    "organoid",
+    "spheroid",
+    "in vitro"
+  ],
+
+  "company_keywords": [
+    "biotech",
+    "pharma",
+    "series a",
+    "series b",
+    "series c",
+    "venture",
+    "funded",
+    "grant",
+    "startup"
+  ]
+}
